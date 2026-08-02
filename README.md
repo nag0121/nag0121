@@ -22,7 +22,7 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
 ### 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,vscode,figma" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,vscode,figma,ci/cd,docker" alt="skills" />
 </p>
 
 **Game Engines / Frameworks**
