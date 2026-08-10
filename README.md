@@ -22,7 +22,7 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
 ### 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,vscode,figma,docker" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,vscode" alt="skills" />
 </p>
 
 **Game Engines / Frameworks**
@@ -99,17 +99,33 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nag0121&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nag0121&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nag0121&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=nag0121&theme=tokyo-night&hide_border=true" alt="activity graph" />
 </p>
+
+---
+
+### 📚 Articles
+
+I occasionally write about game development, web tech, and how I use AI in my day-to-day work as a developer. You can find all my posts on [Medium](https://medium.com/@nagabrahmamupputuri).
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>📄 What Are the Best HTML5 Game Engines?</h4>
+      <p>A rundown of popular HTML5 game engines and how to pick the right one for your project, published on Gamezop's Medium.</p>
+      <p><a href="https://medium.com/gamezop/%EF%B8%8F-what-are-the-best-html5-game-engines-80646633913e?sharedUserId=nagabrahmamupputuri">📖 Read Article</a></p>
+    </td>
+    <td width="50%">
+      <h4>📄 How AI Is Helping Me in My Job as a Game Developer</h4>
+      <p>A personal look at how AI tools have changed my day-to-day workflow as a game developer, from problem-solving to overall speed.</p>
+      <p><a href="https://medium.com/@nagabrahmamupputuri/how-ai-is-helping-me-in-my-job-as-a-game-developer-b7c5a59cab19?sharedUserId=nagabrahmamupputuri">📖 Read Article</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -120,6 +136,7 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
   <a href="https://x.com/nagabrahmam_" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
   <a href="https://nag0121.itch.io/" target="_blank"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
   <a href="https://playgama.com/developer/5107" target="_blank"><img src="https://img.shields.io/badge/Playgama-FF6B00?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+  <a href="https://medium.com/@nagabrahmamupputuri" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
 </p>
 
 <p align="center">
