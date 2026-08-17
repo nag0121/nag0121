@@ -90,6 +90,11 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
         <a href="https://nag0121.itch.io/barah-gashta">🎮 Play Demo</a> ·
         🔒 Private repo
       </p>
+      <p>
+        <a href="https://pixelpicked.com/game/2HT8UES1nyp/barah-gashta-ashta-chamma/" target="_blank" rel="noopener">
+          <img src="https://api.pixelpicked.com/api/badges/2HT8UES1nyp/live.png?theme=dark" width="250" height="54" alt="Approved on PixelPicked" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
@@ -97,6 +102,11 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
 ---
 
 ### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nag0121&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nag0121&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nag0121&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -123,6 +133,27 @@ I occasionally write about game development, web tech, and how I use AI in my da
       <h4>📄 How AI Is Helping Me in My Job as a Game Developer</h4>
       <p>A personal look at how AI tools have changed my day-to-day workflow as a game developer, from problem-solving to overall speed.</p>
       <p><a href="https://medium.com/@nagabrahmamupputuri/how-ai-is-helping-me-in-my-job-as-a-game-developer-b7c5a59cab19?sharedUserId=nagabrahmamupputuri">📖 Read Article</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📱 Google Play Games
+
+<!-- Add your published Google Play game links here -->
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🎮 Game Name</h4>
+      <p>Short one-line description of the game.</p>
+      <p><a href="#">▶️ Get it on Google Play</a></p>
+    </td>
+    <td width="50%">
+      <h4>🎮 Game Name</h4>
+      <p>Short one-line description of the game.</p>
+      <p><a href="#">▶️ Get it on Google Play</a></p>
     </td>
   </tr>
 </table>
