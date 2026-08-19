@@ -139,27 +139,6 @@ I occasionally write about game development, web tech, and how I use AI in my da
 
 ---
 
-### 📱 Google Play Games
-
-<!-- Add your published Google Play game links here -->
-
-<table>
-  <tr>
-    <td width="50%">
-      <h4>🎮 Game Name</h4>
-      <p>Short one-line description of the game.</p>
-      <p><a href="#">▶️ Get it on Google Play</a></p>
-    </td>
-    <td width="50%">
-      <h4>🎮 Game Name</h4>
-      <p>Short one-line description of the game.</p>
-      <p><a href="#">▶️ Get it on Google Play</a></p>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🌐 Connect With Me
 
 <p align="center">
