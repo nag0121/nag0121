@@ -1,20 +1,22 @@
 <h1 align="center">Hi 👋, I'm Nagabrahmam</h1>
-<h3 align="center">Building AI-powered HTML5 games and publishing them across multiple platforms</h3>
+<h3 align="center">Building AI-powered HTML5 games and reusable cross-platform game infrastructure</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Pixi.js+%7C+Three.js+%7C+Phaser+%7C+Cocos;Building+fast%2C+fun%2C+cross-platform+games;Always+optimizing+for+60+FPS+%F0%9F%8E%AE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Pixi.js+%7C+Three.js+%7C+Phaser+%7C+Cocos;Reusable+game+core+%7C+Cross-platform+SDK;Building+fast%2C+fun%2C+cross-platform+games;Always+optimizing+for+60+FPS+%F0%9F%8E%AE" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🎮 About Me
 
-I'm a frontend game developer specializing in **HTML5 / WebGL games** — building AI-powered games and publishing them across multiple platforms.
+I'm a frontend game developer specializing in **HTML5 / WebGL games** — building AI-powered games and reusable infrastructure for faster cross-platform publishing.
 
-- 🕹️ I build games and interactive UI with **Pixi.js, Three.js, Phaser, and Cocos Creator**
-- 🧩 Comfortable across 2D (Pixi/Phaser) and 3D (Three.js) rendering pipelines
-- ⚙️ Focused on performance, clean architecture, and smooth gameplay feel
-- 🤖 Experimenting with AI tools to make my game development workflow smoother — Claude, ChatGPT, ElevenLabs, etc.
+- 🕹️ Build games and interactive UI with **Pixi.js, Three.js, Phaser, and Cocos Creator**
+- 🧩 Develop 2D and 3D rendering pipelines for web and mobile experiences
+- 🧰 Maintain a shared **Pixi.js 8 game core** for scenes, input, audio, localization, saves, and UI
+- 🔌 Build adapter-based SDK integrations for Playgama, Poki, Wavedash, GameDistribution, GameMonetize, and more
+- ⚙️ Focus on performance, clean architecture, gamepad support, monetization, and smooth gameplay feel
+- 🤖 Use AI tools to improve game design, generation, asset pipelines, audio, and development workflows
 - 📫 Reach me at: **nagabrahmamupputuri@gmail.com**
 
 ---
@@ -22,7 +24,7 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
 ### 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,vscode" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,githubactions,docker,figma,vscode" alt="skills" />
 </p>
 
 **Game Engines / Frameworks**
@@ -32,11 +34,56 @@ I'm a frontend game developer specializing in **HTML5 / WebGL games** — buildi
 ![Phaser](https://img.shields.io/badge/Phaser-8853E5?style=for-the-badge&logo=phaser&logoColor=white)
 ![Cocos Creator](https://img.shields.io/badge/Cocos_Creator-55C1E7?style=for-the-badge&logo=cocos&logoColor=white)
 
-**Multiplayer / Backend / Infra**
+**Platform / Backend / Infra**
 
 ![Colyseus](https://img.shields.io/badge/Colyseus-6C2BD9?style=for-the-badge&logo=javascript&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+---
+
+### 🧰 Recent GitHub Work
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🎯 Pixi Game Core</h4>
+      <p>A shared PixiJS 8 foundation providing scene management, input and gamepad support, audio, localization, saves, UI primitives, and performance-friendly lifecycle behavior.</p>
+      <p><a href="https://github.com/nag0121/pixi-game-core">📦 View Repository</a></p>
+    </td>
+    <td width="50%">
+      <h4>🔌 Yali SDK</h4>
+      <p>A platform-neutral adapter SDK for ads, analytics, in-app purchases, payments, saves, and social features across multiple HTML5 game portals.</p>
+      <p><a href="https://github.com/nag0121/yali-sdk">📦 View Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🧱 Yali Pixi Template</h4>
+      <p>A production-oriented PixiJS game template with a staged design pipeline, AI-assisted asset and ElevenLabs audio generation, gamepad support, CI/CD, and mobile packaging.</p>
+      <p><a href="https://github.com/nag0121/yali-pixi-template">📦 View Repository</a></p>
+    </td>
+    <td width="50%">
+      <h4>🪖 Tank Wars 2D</h4>
+      <p>An art-directed 2D tank battle game featuring animated water, destructible terrain, aiming and power mechanics, loading/menu flows, and generated sound assets.</p>
+      <p><a href="https://github.com/nag0121/tank-wars-2d">🎮 View Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🃏 Uno</h4>
+      <p>A new card game built from the Yali Pixi template, with recent work covering package updates and Android app configuration.</p>
+      <p><a href="https://github.com/nag0121/uno">🎮 View Repository</a></p>
+    </td>
+    <td width="50%">
+      <h4>🔢 Numbers Counting</h4>
+      <p>An educational counting game with GitHub Actions CI and FTP deployment configured for automated updates.</p>
+      <p><a href="https://github.com/nag0121/numbers_counting">🎮 View Repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
